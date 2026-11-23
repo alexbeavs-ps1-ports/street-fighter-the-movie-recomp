@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "street-fighter-the-movie-psx",
+  "name": "Street Fighter - The Movie",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "street-fighter-the-movie-recomp",
+  "rom_identity": {
+    "crc32": [
+      "82ed2aba"
+    ],
+    "md5": [
+      "9926c7bf9ec1d9be4925cb72dee6904d"
+    ],
+    "sha1": [
+      "c68b9014153878adf15bfcf1c49ac27d31fd62d0"
+    ],
+    "disc_serials": [
+      "SLUS-00041"
+    ],
+    "sizes": [
+      279979728
+    ],
+    "filenames": [
+      "Street Fighter - The Movie (USA).cue",
+      "Street Fighter - The Movie (USA) (Track 1).bin"
+    ],
+    "track_counts": [
+      30
+    ],
+    "disc_fps": [
+      "437638a3fa25aaf23c5af2f8145b0c7441239335dd32a314bc38c22cac7ddb78"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/street-fighter-the-movie-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "street-fighter-the-movie-*-windows-x64.zip",
+      "linux-x64": "street-fighter-the-movie-*-linux-x64.zip",
+      "macos-arm64": "street-fighter-the-movie-*-macos-arm64.zip",
+      "macos-x64": "street-fighter-the-movie-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "street_fighter_the_movie.exe",
+    "linux": "street_fighter_the_movie",
+    "macos": "street_fighter_the_movie"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/street-fighter-the-movie-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
